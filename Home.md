@@ -29,6 +29,7 @@ https://shika-hachi.github.io/nawabari-bingo/
 
 # その他
 
+* 作ったのはいいけどまだテストプレイしてないです。
 * （チャーで10キルとかできん……リセマラしよ）
 
 # 改版履歴
