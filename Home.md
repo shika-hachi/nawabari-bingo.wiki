@@ -17,7 +17,7 @@ https://shika-hachi.github.io/nawabari-bingo/
 
 # 動作環境
 
-* Windows10のIEとEdge、iPhone5SのSafariで簡単に動作確認しました。
+* Windows10のIEとEdge、iPhone5SのSafariで簡単に動作確認しました。iPhone見づらいな……
 * 最近のブラウザは賢いので他のでもたぶん動くと信じています。
 * 動かなかったらデバッグして直してほしい
 
