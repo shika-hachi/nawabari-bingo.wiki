@@ -29,6 +29,7 @@ https://shika-hachi.github.io/nawabari-bingo/
 
 # その他
 
+* 何かご要望等あれば @sub_zippa までどうぞ。
 * （チャーで10キルとかできん……リセマラしよ）
 
 # 改版履歴
